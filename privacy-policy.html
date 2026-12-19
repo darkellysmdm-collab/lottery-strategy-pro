@@ -10,7 +10,7 @@
 <main>
 <div class="bar"></div>
 <h1>Privacy Policy for Lottery Strategy Pro</h1>
-<p class="meta">Effective date: December 11, 2026</p>
+<p class="meta">Effective date: December 18, 2026</p>
 
 <p>Lottery Strategy Pro ("the app") is a number generator and results tracker for lottery games. This policy explains what happens to your information when you use it.</p>
 
@@ -42,15 +42,16 @@
 <p>On first launch the app suggests a region by reading the country of your SIM card, mobile network or language setting. This happens on your phone, needs no permission, and is not sent anywhere. You can change the region at any time.</p>
 
 <h2>Downloading lottery results</h2>
-<p>To show official results, the app downloads public data directly from these sources:</p>
+<p>To show results, the app downloads public data from these sources:</p>
 <ul>
+<li><strong>Our results server</strong> (lsp-results.pages.dev, hosted by Cloudflare), which collects the results of NY Open Data and the Pennsylvania feed below, and Dominican Republic results from loteriasdominicanas.com, so the app can read them from one place. When it can't be reached or is behind, the app asks NY Open Data and the Pennsylvania feed directly. Dominican results come only from our results server</li>
 <li><strong>NY Open Data</strong> (data.ny.gov), published by the New York State Gaming Commission, for multi-state games such as Powerball and Mega Millions, and for New York games such as Take 5 and Win 4</li>
 <li><strong>The Pennsylvania Lottery's public winning-numbers RSS feed</strong>, hosted by FeedBlitz (feeds.feedblitz.com)</li>
 </ul>
-<p>These requests ask only for winning numbers. They contain none of your plays, settings or personal information. Like any internet request, they reveal your device's IP address and the app's name and version to the server that answers them. Those services handle that information under their own privacy policies.</p>
+<p>These requests ask only for winning numbers. They contain none of your plays, settings or personal information. Like any internet request, they reveal your device's IP address and the app's name and version to the server that answers them. The developer doesn't keep logs of requests to the results server; Cloudflare handles that information under its own privacy policy, and the other services under theirs.</p>
 
 <h2>Notifications</h2>
-<p>If you turn on result notifications, the app checks for new results in the background and shows a notification on your phone. Notifications are created on your device. No notification service or server run by the developer is involved.</p>
+<p>If you turn on result notifications, the app checks for new results in the background and shows a notification on your phone. Notifications are created on your device; no push notification service is used. The background checks download results the same way as above.</p>
 
 <h2>Files and sharing</h2>
 <ul>
@@ -62,7 +63,7 @@
 </ul>
 
 <h2>Purchases</h2>
-<p>Some extra features are sold as optional one-time packs. Payment is handled entirely by Google Play (Android) or the Apple App Store (iPhone) under your account with them; the developer never receives your name, email or payment details. The app asks the store which packs you own and keeps only that list of pack IDs on your phone, so they keep working offline. It is not sent anywhere. Every feature from before the packs remains free.</p>
+<p>Some extra features are sold as optional one-time packs. The app also has an optional tip jar; as a thank-you, a larger tip unlocks packs too. Payment is handled entirely by Google Play (Android) or the Apple App Store (iPhone) under your account with them; the developer never receives your name, email or payment details. The app asks the store which packs and thank-you tips you own and keeps only that list of product IDs, and the pack you chose for a tip, on your phone, so they keep working offline. It is not sent anywhere. Every feature from before the packs remains free.</p>
 
 <h2>Children</h2>
 <p>The app is meant for adults and is not directed at children under 13 (or the minimum age in your country). It does not knowingly collect information from anyone.</p>
